@@ -1,4 +1,4 @@
-##
+## 2019/05/02
 Idag har jag arbetat med HTML i form av ERB, CSS i form av SASS och lite JavaScript. Jag hade problem med min border till länkarna i min dropdown, då de legat över varandra, men jag löste detta genom att sätta en margin på mina list items istället för på länkarna i sig. Jag har även problem med att mitt JavaScript inte gör det jag vill att det skall göra, men det kommer att gå lätt att lösa. Nästa gång skall jag bli klar med min layout och grundläggande JavaScript.
 
 ***
