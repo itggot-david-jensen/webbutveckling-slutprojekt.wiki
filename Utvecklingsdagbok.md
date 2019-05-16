@@ -1,3 +1,7 @@
+## 2019/05/16
+Idag har jag återigen försökt implementera bildinläsning, det gick inte, och verkar inte gå utan JQuery, för att kunna köra funktioner efter det att DOM-trädet lästs in. Jag har även upptäckt att någon form av width-statement ligger och spökar i desktopvy, sidans bredd är något större än fönstret. 
+***
+
 ## 2019/05/12 (skriven retroaktivt)
 Idag har jag färdigställt min mobile-version av sidan, och implementerat större delen av den funktionalitet som jag ville ha. Jag har haft stora problem och framgångar med JavaScript, då jag har hittat och löst problem för att implementera språk- och temainställningar som lagras i sessionsdata, eftersom att jag är osäker på lagstiftning kring kakor.
 ***
