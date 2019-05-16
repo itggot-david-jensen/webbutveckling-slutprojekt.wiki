@@ -1,3 +1,7 @@
+## 2019/05/12 (skriven retroaktivt)
+Idag har jag färdigställt min mobile-version av sidan, och implementerat större delen av den funktionalitet som jag ville ha. Jag har haft stora problem och framgångar med JavaScript, då jag har hittat och löst problem för att implementera språk- och temainställningar som lagras i sessionsdata, eftersom att jag är osäker på lagstiftning kring kakor.
+***
+
 ## 2019/05/09
 Idag har jag fått min dropdown-meny att fungera, och påbörjat styling för min footer. Det var extremt svråt att få dropdownmenyn att passa på ett anständigt sätt, då den först tog mycket lång tid att komma fram efter det att man klickade på knappen för att få fram den. Det försökte jag lösa genom att använda position:relative och placera den inom headern, men detta ledde till att den stack ut från headerns nedre kant, eller hade samma problem som innan. Jag löste detta genom att bygga om min JavaScript helt och hållet, och beräknar tilldelar nu elementet höjd genom JavaScript, vilket kringgår problem som uppstod i SASS. Nästa gång skall jag bli klar med allt HTML-arbete, och majoriteten av mitt CSS-arbete.
 ***
